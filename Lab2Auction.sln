@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab2Auction", "Lab2Auction\Lab2Auction.csproj", "{D95574C4-B4FC-4C93-BFB9-D9FBBBEDE858}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D95574C4-B4FC-4C93-BFB9-D9FBBBEDE858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D95574C4-B4FC-4C93-BFB9-D9FBBBEDE858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D95574C4-B4FC-4C93-BFB9-D9FBBBEDE858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D95574C4-B4FC-4C93-BFB9-D9FBBBEDE858}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

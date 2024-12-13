@@ -1,0 +1,14 @@
+﻿@{
+ViewData["Title"] = "Home Page";
+}
+<div class="text-center">
+    <h1 class="display-4" style="color:blueviolet">Welcome to Auctions Management Project </h1>
+    <h3> HI1031 HT24 Distributed Information System course </h3>
+    <h3> Laboratory 2, ASP.NET MVC </h3>
+    <h3> By: Yasir Riyadh Jabbar / KTH &copy; 2024</h3>
+    <br /><br />
+    <h4 style="color:green">Active User: @ViewData["UserName"]</h4>
+    <h4>@DateTime.Now</h4>
+    <br />
+    <p> <a class="btn btn-primary" href="@Url.Action("Index", "Auctions")">Browse the List of Available Auctions</a> </p>
+</div>

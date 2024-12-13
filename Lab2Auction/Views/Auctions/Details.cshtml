@@ -1,0 +1,72 @@
+﻿@model Lab2Auction.ViewModels.AuctionDetailVM
+@{
+ViewData["Title"] = "Auction Details";
+Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<h1>Auction Details</h1>
+<div>
+    <h4>Auction</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Description)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Description)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.StartingPrice)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.StartingPrice)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.EndDate)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.EndDate)
+        </dd>
+        <dt class="col-sm-2">
+            Auction Owner
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.UserEmail) 
+        </dd>
+    </dl>
+</div>
+<h2>Bids</h2>
+@if (Model.Bids.Any())
+{
+<table class="table">
+    <thead>
+    <tr>
+        <th>Amount</th>
+        <th>Bid Date</th>
+        <th>Bidder</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var bid in Model.Bids)
+    {
+    <tr>
+        <td>@bid.Amount</td>
+        <td>@bid.BidDate.ToString("g")</td>
+        <td>@bid.BidderEmail</td> 
+    </tr>
+    }
+    </tbody>
+</table>
+}
+else
+{
+<p>No bids have been placed on this auction yet.</p>
+}
+<div>
+    <a asp-action="Index" class="btn btn-info">Back to List</a>
+</div>
